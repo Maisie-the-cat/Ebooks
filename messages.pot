@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2018-11-03 14:03+0100\n"
+"POT-Creation-Date: 2018-11-17 16:38+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -44,7 +44,7 @@ msgstr ""
 msgid "Send to Kindle"
 msgstr ""
 
-#: cps/helper.py:78 cps/helper.py:96
+#: cps/helper.py:78 cps/helper.py:96 cps/helper.py:149
 msgid "This e-mail has been sent via Calibre-Web."
 msgstr ""
 
@@ -79,659 +79,659 @@ msgstr ""
 msgid "E-mail: %(book)s"
 msgstr ""
 
-#: cps/helper.py:150
+#: cps/helper.py:151
 msgid "The requested file could not be read. Maybe wrong permissions?"
 msgstr ""
 
-#: cps/helper.py:250
+#: cps/helper.py:251
 #, python-format
 msgid "Rename title from: '%(src)s' to '%(dest)s' failed with error: %(error)s"
 msgstr ""
 
-#: cps/helper.py:259
+#: cps/helper.py:260
 #, python-format
 msgid "Rename author from: '%(src)s' to '%(dest)s' failed with error: %(error)s"
 msgstr ""
 
-#: cps/helper.py:281 cps/helper.py:290
+#: cps/helper.py:282 cps/helper.py:291
 #, python-format
 msgid "File %(file)s not found on Google Drive"
 msgstr ""
 
-#: cps/helper.py:308
+#: cps/helper.py:309
 #, python-format
 msgid "Book path %(path)s not found on Google Drive"
 msgstr ""
 
-#: cps/helper.py:565
+#: cps/helper.py:570
 msgid "Error excecuting UnRar"
 msgstr ""
 
-#: cps/helper.py:567
+#: cps/helper.py:572
 msgid "Unrar binary file not found"
 msgstr ""
 
-#: cps/helper.py:609
+#: cps/helper.py:614
 msgid "Waiting"
 msgstr ""
 
-#: cps/helper.py:611
+#: cps/helper.py:616
 msgid "Failed"
 msgstr ""
 
-#: cps/helper.py:613
+#: cps/helper.py:618
 msgid "Started"
 msgstr ""
 
-#: cps/helper.py:615
+#: cps/helper.py:620
 msgid "Finished"
 msgstr ""
 
-#: cps/helper.py:617
+#: cps/helper.py:622
 msgid "Unknown Status"
 msgstr ""
 
-#: cps/helper.py:622
+#: cps/helper.py:627
 msgid "E-mail: "
 msgstr ""
 
-#: cps/helper.py:624 cps/helper.py:628
+#: cps/helper.py:629 cps/helper.py:633
 msgid "Convert: "
 msgstr ""
 
-#: cps/helper.py:626
+#: cps/helper.py:631
 msgid "Upload: "
 msgstr ""
 
-#: cps/helper.py:630
+#: cps/helper.py:635
 msgid "Unknown Task: "
 msgstr ""
 
-#: cps/web.py:1132 cps/web.py:2842
+#: cps/web.py:1155 cps/web.py:2858
 msgid "Unknown"
 msgstr ""
 
-#: cps/web.py:1141 cps/web.py:1172 cps/web.py:1257
+#: cps/web.py:1164 cps/web.py:1195 cps/web.py:1280
 msgid "HTTP Error"
 msgstr ""
 
-#: cps/web.py:1143 cps/web.py:1174 cps/web.py:1258
+#: cps/web.py:1166 cps/web.py:1197 cps/web.py:1281
 msgid "Connection error"
 msgstr ""
 
-#: cps/web.py:1145 cps/web.py:1176 cps/web.py:1259
+#: cps/web.py:1168 cps/web.py:1199 cps/web.py:1282
 msgid "Timeout while establishing connection"
 msgstr ""
 
-#: cps/web.py:1147 cps/web.py:1178 cps/web.py:1260
+#: cps/web.py:1170 cps/web.py:1201 cps/web.py:1283
 msgid "General error"
 msgstr ""
 
-#: cps/web.py:1153
+#: cps/web.py:1176
 msgid "Unexpected data while reading update information"
 msgstr ""
 
-#: cps/web.py:1160
+#: cps/web.py:1183
 msgid "No update available. You already have the latest version installed"
 msgstr ""
 
-#: cps/web.py:1185
+#: cps/web.py:1208
 msgid "A new update is available. Click on the button below to update to the latest version."
 msgstr ""
 
-#: cps/web.py:1235
+#: cps/web.py:1258
 msgid "Could not fetch update information"
 msgstr ""
 
-#: cps/web.py:1250
+#: cps/web.py:1273
 msgid "Requesting update package"
 msgstr ""
 
-#: cps/web.py:1251
+#: cps/web.py:1274
 msgid "Downloading update package"
 msgstr ""
 
-#: cps/web.py:1252
+#: cps/web.py:1275
 msgid "Unzipping update package"
 msgstr ""
 
-#: cps/web.py:1253
+#: cps/web.py:1276
 msgid "Replacing files"
 msgstr ""
 
-#: cps/web.py:1254
+#: cps/web.py:1277
 msgid "Database connections are closed"
 msgstr ""
 
-#: cps/web.py:1255
+#: cps/web.py:1278
 msgid "Stopping server"
 msgstr ""
 
-#: cps/web.py:1256
+#: cps/web.py:1279
 msgid "Update finished, please press okay and reload page"
 msgstr ""
 
-#: cps/web.py:1257 cps/web.py:1258 cps/web.py:1259 cps/web.py:1260
+#: cps/web.py:1280 cps/web.py:1281 cps/web.py:1282 cps/web.py:1283
 msgid "Update failed:"
 msgstr ""
 
-#: cps/web.py:1283
+#: cps/web.py:1306
 msgid "Recently Added Books"
 msgstr ""
 
-#: cps/web.py:1293
+#: cps/web.py:1316
 msgid "Newest Books"
 msgstr ""
 
-#: cps/web.py:1305
+#: cps/web.py:1328
 msgid "Oldest Books"
 msgstr ""
 
-#: cps/web.py:1317
+#: cps/web.py:1340
 msgid "Books (A-Z)"
 msgstr ""
 
-#: cps/web.py:1328
+#: cps/web.py:1351
 msgid "Books (Z-A)"
 msgstr ""
 
-#: cps/web.py:1357
+#: cps/web.py:1380
 msgid "Hot Books (most downloaded)"
 msgstr ""
 
-#: cps/web.py:1370
+#: cps/web.py:1393
 msgid "Best rated books"
 msgstr ""
 
-#: cps/templates/index.xml:39 cps/web.py:1383
+#: cps/templates/index.xml:39 cps/web.py:1406
 msgid "Random Books"
 msgstr ""
 
-#: cps/web.py:1398
+#: cps/web.py:1421
 msgid "Author list"
 msgstr ""
 
-#: cps/web.py:1410 cps/web.py:1501 cps/web.py:1663 cps/web.py:2206
+#: cps/web.py:1433 cps/web.py:1524 cps/web.py:1686 cps/web.py:2229
 msgid "Error opening eBook. File does not exist or file is not accessible:"
 msgstr ""
 
-#: cps/web.py:1438
+#: cps/web.py:1461
 msgid "Publisher list"
 msgstr ""
 
-#: cps/web.py:1452
+#: cps/web.py:1475
 #, python-format
 msgid "Publisher: %(name)s"
 msgstr ""
 
-#: cps/templates/index.xml:83 cps/web.py:1484
+#: cps/templates/index.xml:83 cps/web.py:1507
 msgid "Series list"
 msgstr ""
 
-#: cps/web.py:1499
+#: cps/web.py:1522
 #, python-format
 msgid "Series: %(serie)s"
 msgstr ""
 
-#: cps/web.py:1528
+#: cps/web.py:1551
 msgid "Available languages"
 msgstr ""
 
-#: cps/web.py:1548
+#: cps/web.py:1571
 #, python-format
 msgid "Language: %(name)s"
 msgstr ""
 
-#: cps/templates/index.xml:76 cps/web.py:1559
+#: cps/templates/index.xml:76 cps/web.py:1582
 msgid "Category list"
 msgstr ""
 
-#: cps/web.py:1573
+#: cps/web.py:1596
 #, python-format
 msgid "Category: %(name)s"
 msgstr ""
 
-#: cps/templates/layout.html:71 cps/web.py:1699
+#: cps/templates/layout.html:71 cps/web.py:1722
 msgid "Tasks"
 msgstr ""
 
-#: cps/web.py:1733
+#: cps/web.py:1756
 msgid "Statistics"
 msgstr ""
 
-#: cps/web.py:1840
+#: cps/web.py:1863
 msgid "Callback domain is not verified, please follow steps to verify domain in google developer console"
 msgstr ""
 
-#: cps/web.py:1915
+#: cps/web.py:1938
 msgid "Server restarted, please reload page"
 msgstr ""
 
-#: cps/web.py:1918
+#: cps/web.py:1941
 msgid "Performing shutdown of server, please close window"
 msgstr ""
 
-#: cps/web.py:1937
+#: cps/web.py:1960
 msgid "Update done"
 msgstr ""
 
-#: cps/web.py:2007
+#: cps/web.py:2030
 msgid "Published after "
 msgstr ""
 
-#: cps/web.py:2014
+#: cps/web.py:2037
 msgid "Published before "
 msgstr ""
 
-#: cps/web.py:2028
+#: cps/web.py:2051
 #, python-format
 msgid "Rating <= %(rating)s"
 msgstr ""
 
-#: cps/web.py:2030
+#: cps/web.py:2053
 #, python-format
 msgid "Rating >= %(rating)s"
 msgstr ""
 
-#: cps/web.py:2089 cps/web.py:2098
+#: cps/web.py:2112 cps/web.py:2121
 msgid "search"
 msgstr ""
 
 #: cps/templates/index.xml:47 cps/templates/index.xml:51
-#: cps/templates/layout.html:146 cps/web.py:2165
+#: cps/templates/layout.html:146 cps/web.py:2188
 msgid "Read Books"
 msgstr ""
 
 #: cps/templates/index.xml:55 cps/templates/index.xml:59
-#: cps/templates/layout.html:148 cps/web.py:2168
+#: cps/templates/layout.html:148 cps/web.py:2191
 msgid "Unread Books"
 msgstr ""
 
-#: cps/web.py:2216 cps/web.py:2218 cps/web.py:2220 cps/web.py:2232
+#: cps/web.py:2239 cps/web.py:2241 cps/web.py:2243 cps/web.py:2255
 msgid "Read a Book"
 msgstr ""
 
-#: cps/web.py:2298 cps/web.py:3201
+#: cps/web.py:2314 cps/web.py:3217
 msgid "Please fill out all fields!"
 msgstr ""
 
-#: cps/web.py:2299 cps/web.py:2320 cps/web.py:2324 cps/web.py:2329
-#: cps/web.py:2331
+#: cps/web.py:2315 cps/web.py:2336 cps/web.py:2340 cps/web.py:2345
+#: cps/web.py:2347
 msgid "register"
 msgstr ""
 
-#: cps/web.py:2319 cps/web.py:3417
+#: cps/web.py:2335 cps/web.py:3433
 msgid "An unknown error occurred. Please try again later."
 msgstr ""
 
-#: cps/web.py:2322
+#: cps/web.py:2338
 msgid "Your e-mail is not allowed to register"
 msgstr ""
 
-#: cps/web.py:2325
+#: cps/web.py:2341
 msgid "Confirmation e-mail was send to your e-mail account."
 msgstr ""
 
-#: cps/web.py:2328
+#: cps/web.py:2344
 msgid "This username or e-mail address is already in use."
 msgstr ""
 
-#: cps/web.py:2345 cps/web.py:2441
+#: cps/web.py:2361 cps/web.py:2457
 #, python-format
 msgid "you are now logged in as: '%(nickname)s'"
 msgstr ""
 
-#: cps/web.py:2350
+#: cps/web.py:2366
 msgid "Wrong Username or Password"
 msgstr ""
 
-#: cps/web.py:2356 cps/web.py:2377
+#: cps/web.py:2372 cps/web.py:2393
 msgid "login"
 msgstr ""
 
-#: cps/web.py:2389 cps/web.py:2420
+#: cps/web.py:2405 cps/web.py:2436
 msgid "Token not found"
 msgstr ""
 
-#: cps/web.py:2397 cps/web.py:2428
+#: cps/web.py:2413 cps/web.py:2444
 msgid "Token has expired"
 msgstr ""
 
-#: cps/web.py:2405
+#: cps/web.py:2421
 msgid "Success! Please return to your device"
 msgstr ""
 
-#: cps/web.py:2455
+#: cps/web.py:2471
 msgid "Please configure the SMTP mail settings first..."
 msgstr ""
 
-#: cps/web.py:2459
+#: cps/web.py:2475
 #, python-format
 msgid "Book successfully queued for sending to %(kindlemail)s"
 msgstr ""
 
-#: cps/web.py:2463
+#: cps/web.py:2479
 #, python-format
 msgid "There was an error sending this book: %(res)s"
 msgstr ""
 
-#: cps/web.py:2465 cps/web.py:3255
+#: cps/web.py:2481 cps/web.py:3271
 msgid "Please configure your kindle e-mail address first..."
 msgstr ""
 
-#: cps/web.py:2476 cps/web.py:2528
+#: cps/web.py:2492 cps/web.py:2544
 msgid "Invalid shelf specified"
 msgstr ""
 
-#: cps/web.py:2483
+#: cps/web.py:2499
 #, python-format
 msgid "Sorry you are not allowed to add a book to the the shelf: %(shelfname)s"
 msgstr ""
 
-#: cps/web.py:2491
+#: cps/web.py:2507
 msgid "You are not allowed to edit public shelves"
 msgstr ""
 
-#: cps/web.py:2500
+#: cps/web.py:2516
 #, python-format
 msgid "Book is already part of the shelf: %(shelfname)s"
 msgstr ""
 
-#: cps/web.py:2514
+#: cps/web.py:2530
 #, python-format
 msgid "Book has been added to shelf: %(sname)s"
 msgstr ""
 
-#: cps/web.py:2533
+#: cps/web.py:2549
 #, python-format
 msgid "You are not allowed to add a book to the the shelf: %(name)s"
 msgstr ""
 
-#: cps/web.py:2538
+#: cps/web.py:2554
 msgid "User is not allowed to edit public shelves"
-msgstr ""
-
-#: cps/web.py:2556
-#, python-format
-msgid "Books are already part of the shelf: %(name)s"
-msgstr ""
-
-#: cps/web.py:2570
-#, python-format
-msgid "Books have been added to shelf: %(sname)s"
 msgstr ""
 
 #: cps/web.py:2572
 #, python-format
+msgid "Books are already part of the shelf: %(name)s"
+msgstr ""
+
+#: cps/web.py:2586
+#, python-format
+msgid "Books have been added to shelf: %(sname)s"
+msgstr ""
+
+#: cps/web.py:2588
+#, python-format
 msgid "Could not add books to shelf: %(sname)s"
 msgstr ""
 
-#: cps/web.py:2609
+#: cps/web.py:2625
 #, python-format
 msgid "Book has been removed from shelf: %(sname)s"
 msgstr ""
 
-#: cps/web.py:2615
+#: cps/web.py:2631
 #, python-format
 msgid "Sorry you are not allowed to remove a book from this shelf: %(sname)s"
 msgstr ""
 
-#: cps/web.py:2635 cps/web.py:2659
+#: cps/web.py:2651 cps/web.py:2675
 #, python-format
 msgid "A shelf with the name '%(title)s' already exists."
 msgstr ""
 
-#: cps/web.py:2640
+#: cps/web.py:2656
 #, python-format
 msgid "Shelf %(title)s created"
 msgstr ""
 
-#: cps/web.py:2642 cps/web.py:2670
+#: cps/web.py:2658 cps/web.py:2686
 msgid "There was an error"
 msgstr ""
 
-#: cps/web.py:2643 cps/web.py:2645
+#: cps/web.py:2659 cps/web.py:2661
 msgid "create a shelf"
 msgstr ""
 
-#: cps/web.py:2668
+#: cps/web.py:2684
 #, python-format
 msgid "Shelf %(title)s changed"
 msgstr ""
 
-#: cps/web.py:2671 cps/web.py:2673
+#: cps/web.py:2687 cps/web.py:2689
 msgid "Edit a shelf"
 msgstr ""
 
-#: cps/web.py:2694
+#: cps/web.py:2710
 #, python-format
 msgid "successfully deleted shelf %(name)s"
 msgstr ""
 
-#: cps/web.py:2721
+#: cps/web.py:2737
 #, python-format
 msgid "Shelf: '%(name)s'"
 msgstr ""
 
-#: cps/web.py:2724
+#: cps/web.py:2740
 msgid "Error opening shelf. Shelf does not exist or is not accessible"
 msgstr ""
 
-#: cps/web.py:2755
+#: cps/web.py:2771
 #, python-format
 msgid "Change order of Shelf: '%(name)s'"
 msgstr ""
 
-#: cps/web.py:2784 cps/web.py:3207
+#: cps/web.py:2800 cps/web.py:3223
 msgid "E-mail is not from valid domain"
 msgstr ""
 
-#: cps/web.py:2786 cps/web.py:2829 cps/web.py:2832
+#: cps/web.py:2802 cps/web.py:2845 cps/web.py:2848
 #, python-format
 msgid "%(name)s's profile"
 msgstr ""
 
-#: cps/web.py:2827
+#: cps/web.py:2843
 msgid "Found an existing account for this e-mail address."
 msgstr ""
 
-#: cps/web.py:2830
+#: cps/web.py:2846
 msgid "Profile updated"
 msgstr ""
 
-#: cps/web.py:2858
+#: cps/web.py:2874
 msgid "Admin page"
 msgstr ""
 
-#: cps/web.py:2938 cps/web.py:3112
+#: cps/web.py:2954 cps/web.py:3128
 msgid "Calibre-Web configuration updated"
 msgstr ""
 
-#: cps/templates/admin.html:100 cps/web.py:2951
+#: cps/templates/admin.html:100 cps/web.py:2967
 msgid "UI Configuration"
 msgstr ""
 
-#: cps/web.py:2969
+#: cps/web.py:2985
 msgid "Import of optional Google Drive requirements missing"
 msgstr ""
 
-#: cps/web.py:2972
+#: cps/web.py:2988
 msgid "client_secrets.json is missing or not readable"
 msgstr ""
 
-#: cps/web.py:2977 cps/web.py:3004
+#: cps/web.py:2993 cps/web.py:3020
 msgid "client_secrets.json is not configured for web application"
 msgstr ""
 
-#: cps/templates/admin.html:99 cps/web.py:3007 cps/web.py:3033 cps/web.py:3045
-#: cps/web.py:3088 cps/web.py:3103 cps/web.py:3120 cps/web.py:3127
-#: cps/web.py:3142
+#: cps/templates/admin.html:99 cps/web.py:3023 cps/web.py:3049 cps/web.py:3061
+#: cps/web.py:3104 cps/web.py:3119 cps/web.py:3136 cps/web.py:3143
+#: cps/web.py:3158
 msgid "Basic Configuration"
 msgstr ""
 
-#: cps/web.py:3030
+#: cps/web.py:3046
 msgid "Keyfile location is not valid, please enter correct path"
 msgstr ""
 
-#: cps/web.py:3042
+#: cps/web.py:3058
 msgid "Certfile location is not valid, please enter correct path"
 msgstr ""
 
-#: cps/web.py:3085
+#: cps/web.py:3101
 msgid "Logfile location is not valid, please enter correct path"
 msgstr ""
 
-#: cps/web.py:3124
+#: cps/web.py:3140
 msgid "DB location is not valid, please enter correct path"
 msgstr ""
 
-#: cps/templates/admin.html:33 cps/web.py:3203 cps/web.py:3209 cps/web.py:3225
+#: cps/templates/admin.html:33 cps/web.py:3219 cps/web.py:3225 cps/web.py:3241
 msgid "Add new user"
 msgstr ""
 
-#: cps/web.py:3215
+#: cps/web.py:3231
 #, python-format
 msgid "User '%(user)s' created"
 msgstr ""
 
-#: cps/web.py:3219
+#: cps/web.py:3235
 msgid "Found an existing account for this e-mail address or nickname."
 msgstr ""
 
-#: cps/web.py:3243 cps/web.py:3257
+#: cps/web.py:3259 cps/web.py:3273
 msgid "E-mail server settings updated"
 msgstr ""
 
-#: cps/web.py:3250
+#: cps/web.py:3266
 #, python-format
 msgid "Test e-mail successfully send to %(kindlemail)s"
 msgstr ""
 
-#: cps/web.py:3253
+#: cps/web.py:3269
 #, python-format
 msgid "There was an error sending the Test e-mail: %(res)s"
 msgstr ""
 
-#: cps/web.py:3258
+#: cps/web.py:3274
 msgid "Edit e-mail server settings"
 msgstr ""
 
-#: cps/web.py:3283
+#: cps/web.py:3299
 #, python-format
 msgid "User '%(nick)s' deleted"
 msgstr ""
 
-#: cps/web.py:3392
+#: cps/web.py:3408
 #, python-format
 msgid "User '%(nick)s' updated"
 msgstr ""
 
-#: cps/web.py:3395
+#: cps/web.py:3411
 msgid "An unknown error occured."
 msgstr ""
 
-#: cps/web.py:3397
+#: cps/web.py:3413
 #, python-format
 msgid "Edit User %(nick)s"
 msgstr ""
 
-#: cps/web.py:3414
+#: cps/web.py:3430
 #, python-format
 msgid "Password for user %(user)s reset"
 msgstr ""
 
-#: cps/web.py:3428 cps/web.py:3629
+#: cps/web.py:3444 cps/web.py:3645
 msgid "Error opening eBook. File does not exist or file is not accessible"
 msgstr ""
 
-#: cps/web.py:3453 cps/web.py:3912
+#: cps/web.py:3469 cps/web.py:3928
 msgid "edit metadata"
 msgstr ""
 
-#: cps/web.py:3546 cps/web.py:3782
+#: cps/web.py:3562 cps/web.py:3798
 #, python-format
 msgid "File extension '%(ext)s' is not allowed to be uploaded to this server"
 msgstr ""
 
-#: cps/web.py:3550 cps/web.py:3786
+#: cps/web.py:3566 cps/web.py:3802
 msgid "File to be uploaded must have an extension"
 msgstr ""
 
-#: cps/web.py:3562 cps/web.py:3806
+#: cps/web.py:3578 cps/web.py:3822
 #, python-format
 msgid "Failed to create path %(path)s (Permission denied)."
 msgstr ""
 
-#: cps/web.py:3567
+#: cps/web.py:3583
 #, python-format
 msgid "Failed to store file %(file)s."
 msgstr ""
 
-#: cps/web.py:3583
+#: cps/web.py:3599
 #, python-format
 msgid "File format %(ext)s added to %(book)s"
 msgstr ""
 
-#: cps/web.py:3601
+#: cps/web.py:3617
 #, python-format
 msgid "Failed to create path for cover %(path)s (Permission denied)."
 msgstr ""
 
-#: cps/web.py:3608
+#: cps/web.py:3624
 #, python-format
 msgid "Failed to store cover-file %(cover)s."
 msgstr ""
 
-#: cps/web.py:3611
+#: cps/web.py:3627
 msgid "Cover-file is not a valid image file"
 msgstr ""
 
-#: cps/web.py:3641 cps/web.py:3650 cps/web.py:3654
+#: cps/web.py:3657 cps/web.py:3666 cps/web.py:3670
 msgid "unknown"
 msgstr ""
 
-#: cps/web.py:3673
+#: cps/web.py:3689
 msgid "Cover is not a jpg file, can't save"
 msgstr ""
 
-#: cps/web.py:3721
+#: cps/web.py:3737
 #, python-format
 msgid "%(langname)s is not a valid language"
 msgstr ""
 
-#: cps/web.py:3752
+#: cps/web.py:3768
 msgid "Metadata successfully updated"
 msgstr ""
 
-#: cps/web.py:3761
+#: cps/web.py:3777
 msgid "Error editing book, please check logfile for details"
 msgstr ""
 
-#: cps/web.py:3811
+#: cps/web.py:3827
 #, python-format
 msgid "Failed to store file %(file)s (Permission denied)."
 msgstr ""
 
-#: cps/web.py:3816
+#: cps/web.py:3832
 #, python-format
 msgid "Failed to delete file %(file)s (Permission denied)."
 msgstr ""
 
-#: cps/web.py:3898
+#: cps/web.py:3914
 #, python-format
 msgid "File %(file)s uploaded"
 msgstr ""
 
-#: cps/web.py:3928
+#: cps/web.py:3944
 msgid "Source or destination format for conversion missing"
 msgstr ""
 
-#: cps/web.py:3938
+#: cps/web.py:3954
 #, python-format
 msgid "Book successfully queued for converting to %(book_format)s"
 msgstr ""
 
-#: cps/web.py:3942
+#: cps/web.py:3958
 #, python-format
 msgid "There was an error converting this book: %(res)s"
 msgstr ""
@@ -892,7 +892,7 @@ msgid "Do you really want to restart Calibre-Web?"
 msgstr ""
 
 #: cps/templates/admin.html:150 cps/templates/admin.html:164
-#: cps/templates/admin.html:184 cps/templates/shelf.html:61
+#: cps/templates/admin.html:184 cps/templates/shelf.html:63
 msgid "Ok"
 msgstr ""
 
@@ -900,7 +900,7 @@ msgstr ""
 #: cps/templates/book_edit.html:178 cps/templates/book_edit.html:200
 #: cps/templates/config_edit.html:212 cps/templates/config_view_edit.html:168
 #: cps/templates/email_edit.html:40 cps/templates/email_edit.html:75
-#: cps/templates/shelf.html:62 cps/templates/shelf_edit.html:19
+#: cps/templates/shelf.html:64 cps/templates/shelf_edit.html:19
 #: cps/templates/shelf_order.html:12 cps/templates/user_edit.html:155
 msgid "Back"
 msgstr ""
@@ -921,7 +921,7 @@ msgstr ""
 msgid "In Library"
 msgstr ""
 
-#: cps/templates/author.html:69
+#: cps/templates/author.html:71
 msgid "More by"
 msgstr ""
 
@@ -1433,6 +1433,10 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
+#: cps/templates/http_error.html:23
+msgid "Back to home"
+msgstr ""
+
 #: cps/templates/index.html:5
 msgid "Discover (Random Books)"
 msgstr ""
@@ -1801,11 +1805,11 @@ msgstr ""
 msgid "Change order"
 msgstr ""
 
-#: cps/templates/shelf.html:56
+#: cps/templates/shelf.html:58
 msgid "Do you really want to delete the shelf?"
 msgstr ""
 
-#: cps/templates/shelf.html:59
+#: cps/templates/shelf.html:61
 msgid "Shelf will be lost for everybody and forever!"
 msgstr ""
 
