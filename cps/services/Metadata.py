@@ -25,8 +25,3 @@ class Metadata():
 
     def set_status(self, state):
         self.active = state
-
-    def search(self, query):
-        if self.active:
-            return [1]
-        return []
